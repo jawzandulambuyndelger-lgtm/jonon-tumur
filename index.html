@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Жонон Төмөр ХХК | Арматур ба Катангийн Найдвартай Нийлүүлэгч</title>
+  <meta name="description" content="Жонон Төмөр ХХК - Барилгын өндөр чанартай арматур, катанги, эржгэр катангийн бөөний болон жижиглэнгийн найдвартай худалдаа. Лабораторийн шинжилгээний бичигтэй, стандартын баталгаатай.">
+  <link rel="icon" type="image/png" href="assets/jonon-logo-transparent.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div style="background: linear-gradient(90deg, #991B1B 0%, #DC2626 50%, #991B1B 100%); color: #FFF; font-size: 0.85rem; font-weight: 700; text-align: center; padding: 0.45rem 1rem;">
+    <span>⚡ Барилгын материалын бэлэн нөөц • Бугат болон дотоодын чанартай арматур • Борлуулалт: 8590-2277</span>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="#" class="brand-link">
+        <img src="assets/jonon-logo-transparent.png" alt="" class="brand-logo" width="597" height="451">
+        <span class="brand-name">ЖОНОН<br>ТӨМӨР ХХК</span>
+      </a>
+
+      <nav>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#about" class="nav-link active">Бидний тухай</a></li>
+          <li><a href="#calculator" class="nav-link">Тооцоолуур</a></li>
+          <li><a href="#products" class="nav-link">Бүтээгдэхүүн</a></li>
+          <li><a href="#advantages" class="nav-link">Давуу тал</a></li>
+          <li><a href="#contact" class="nav-link">Холбоо барих</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Цэс нээх">
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="hero">
+    <div class="hero-bg-glow"></div>
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="badge-tag">
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+          </svg>
+          Барилгын найдвартай түнш
+        </div>
+
+        <h1 class="hero-title">
+          БАРИЛГЫН ЧАНАР, <br>
+          <span class="highlight-red">БАТ БӨХ БАЙДАЛ</span> БИДНЭЭС ЭХЭЛНЭ
+        </h1>
+
+        <p class="hero-desc">
+          Жонон Төмөр ХХК нь Бугатын болон дотоодын шилдэг үйлдвэрүүдийн өндөр чанартай Ф10–Ф32 арматур, катанги, эржгэр катангийг баталгаат шинжилгээний бичигтэйгээр нийлүүлж байна.
+        </p>
+
+        <div class="hero-badges-row">
+          <div class="hero-badge-pill">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+            </svg>
+            Шинжилгээний бичигтэй
+          </div>
+          <div class="hero-badge-pill">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+            </svg>
+            Шуурхай ачилт, тээвэрлэлт
+          </div>
+          <div class="hero-badge-pill">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+            </svg>
+            Бөөний & жижиглэн үнэ
+          </div>
+        </div>
+
+        <div class="hero-cta-group">
+          <a href="#calculator" class="btn-primary">
+            <svg style="width: 18px; height: 18px;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"></path>
+            </svg>
+            Арматурын жин тооцоолох
+          </a>
+          <a href="#contact" class="btn-secondary">
+            Холбоо барих
+          </a>
+        </div>
+
+        <div class="hero-stats-row">
+          <div class="stat-item">
+            <h3>Ф10–Ф32</h3>
+            <p>Арматурын бүх хэмжээ</p>
+          </div>
+          <div class="stat-item">
+            <h3>100<span>%</span></h3>
+            <p>Чанарын баталгаа</p>
+          </div>
+          <div class="stat-item">
+            <h3>24/7</h3>
+            <p>Шуурхай зөвлөгөө</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Visual Card -->
+      <div class="hero-card">
+        <div class="hero-card-img-wrap">
+          <img src="assets/images/hero_rebar_stock.jpg" alt="Жонон Төмөр - Арматур агуулах нөөц" class="hero-card-img">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section about-section" id="about">
+    <div class="container">
+      <div class="section-title-wrap">
+        <div class="badge-tag">Бидний тухай</div>
+        <h2 class="section-title">Барилгын Төмөр Хийц, Арматурын <span>Найдвартай Нийлүүлэгч</span></h2>
+        <p class="section-desc">
+          Жонон Төмөр ХХК нь барилгын салбарын өсөн нэмэгдэж буй эрэлт хэрэгцээг хангах зорилгоор Бугат болон дотоодын шилдэг үйлдвэрүүдийн стандартын шаардлага хангасан чанартай арматур, катангийг шууд үйлдвэрлэгчийн гэрээгээр найдвартай нийлүүлж байна.
+        </p>
+      </div>
+
+      <!-- 4-Column Key Metrics Bar -->
+      <div class="about-metrics-bar">
+        <div class="about-metric-card">
+          <div class="about-metric-num">100%</div>
+          <div class="about-metric-title">Баталгаат шинжилгээний бичигтэй</div>
+          <div class="about-metric-desc">MNS 0279:2018 болон GB/T стандартын шаардлагыг бүрэн хангасан сорилтын бичиг дагалдана.</div>
+        </div>
+
+        <div class="about-metric-card">
+          <div class="about-metric-num">Ф6 – Ф32</div>
+          <div class="about-metric-title">Бүх хэмжээний бэлэн нөөц</div>
+          <div class="about-metric-desc">Сонсголон дахь өөрийн агуулахад бүх голч болон катангийн байнгын бэлэн нөөцтэй.</div>
+        </div>
+
+        <div class="about-metric-card">
+          <div class="about-metric-num">Түргэн шуурхай</div>
+          <div class="about-metric-title">Өөрийн крантай машин, хүргэлтийн үйлчилгээ</div>
+          <div class="about-metric-desc">Улаанбаатар хот болон орон нутгийн барилгын талбайд крантай машинаар түргэн шуурхай хүргэнэ.</div>
+        </div>
+
+        <div class="about-metric-card">
+          <div class="about-metric-num">НӨАТ-тэй</div>
+          <div class="about-metric-title">Албан ёсны E-barimt, гэрээт нийлүүлэлт</div>
+          <div class="about-metric-desc">Аж ахуйн нэгжүүдтэй нийлүүлэлтийн гэрээ байгуулж, албан ёсны НӨАТ олгоно.</div>
+        </div>
+      </div>
+
+      <!-- Quality Assurance & Cooperation Sub-block -->
+      <div class="about-cooperation-wrap">
+        <div class="coop-card">
+          <div class="coop-top-badge">Чанарын баталгаа</div>
+          <h3 class="coop-title">Бугатын үйлдвэр & Дотоодын шилдэг нийлүүлэлт</h3>
+          <p class="coop-text">
+            Барилгын даацын хийцийн үндэс суурь болох арматур, катангийг лабораторийн итгэмжлэгдсэн шинжилгээний бичигтэйгээр нийлүүлдэг. Багц бүр өөрийн марк болон дагалдах бичигтэй.
+          </p>
+          <div class="coop-action-row">
+            <button type="button" class="btn-cert-preview" id="btnOpenCertModal">
+              <span>Шинжилгээний бичгийн загвар үзэх</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="coop-card">
+          <div class="coop-top-badge" style="background: rgba(56, 189, 248, 0.15); border-color: rgba(56, 189, 248, 0.4); color: #7DD3FC;">Хамтын ажиллагаа</div>
+          <h3 class="coop-title">Төлбөрийн уян хатан нөхцөл & Төслийн гэрээ</h3>
+          <p class="coop-text">
+            Барилгын төсөл хэрэгжүүлэгч компаниуд, ерөнхий гүйцэтгэгч нарт зориулсан таатай нөхцөл (бэлэн, дансаар, төслийн үе шатны гэрээгээр) санал болгож байна.
+          </p>
+          <div class="coop-bullets-grid">
+            <div class="coop-bullet">✓ Бэлэн болон дансаар төлбөр хийх</div>
+            <div class="coop-bullet">✓ Төслийн үе шатны гэрээт нийлүүлэлт</div>
+            <div class="coop-bullet">✓ Бөөний худалдан авалтын үнийн хөнгөлөлт</div>
+            <div class="coop-bullet">✓ Албан ёсны НӨАТ, E-barimt</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Interactive Rebar Calculator Section -->
+  <section class="section calc-section" id="calculator">
+    <div class="container">
+      <div class="section-title-wrap">
+        <div class="badge-tag">Инженер, барилгачдад зориулав</div>
+        <h2 class="section-title">Арматурын Жин & <span>Үнийн Тооцоолуур</span></h2>
+        <p class="section-desc">
+          Диаметр болон хэрэгцээт метрээ сонгон нийт жин, 12м боодлын тоо болон ойролцоо төсвийг секундийн дотор тооцоолоорой.
+        </p>
+      </div>
+
+      <div class="calc-container">
+        <!-- Input Column -->
+        <div class="calc-inputs-col">
+          <div>
+            <div class="form-group-title">
+              <span>1. Диаметр сонгох (Ф)</span>
+              <span style="color: var(--accent-red); font-size: 0.85rem;">Стандарт MNS/GB</span>
+            </div>
+            <div class="diameter-pills">
+              <button class="diameter-btn" data-d="6">Ф6</button>
+              <button class="diameter-btn" data-d="8">Ф8</button>
+              <button class="diameter-btn" data-d="10">Ф10</button>
+              <button class="diameter-btn" data-d="12">Ф12</button>
+              <button class="diameter-btn" data-d="14">Ф14</button>
+              <button class="diameter-btn active" data-d="16">Ф16</button>
+              <button class="diameter-btn" data-d="18">Ф18</button>
+              <button class="diameter-btn" data-d="20">Ф20</button>
+              <button class="diameter-btn" data-d="22">Ф22</button>
+              <button class="diameter-btn" data-d="25">Ф25</button>
+              <button class="diameter-btn" data-d="28">Ф28</button>
+              <button class="diameter-btn" data-d="32">Ф32</button>
+            </div>
+          </div>
+
+          <div>
+            <div class="form-group-title">
+              <span>2. Тооцоолох төрөл</span>
+            </div>
+            <div class="calc-mode-switch">
+              <button class="mode-btn active" data-mode="meters">Метрээр</button>
+              <button class="mode-btn" data-mode="bars">Боодлоор (12м)</button>
+              <button class="mode-btn" data-mode="tons">Тонноор</button>
+            </div>
+          </div>
+
+          <div>
+            <div class="form-group-title">
+              <span>3. Тоо хэмжээ оруулах</span>
+            </div>
+            <div class="calc-input-wrap">
+              <input type="number" id="calcQtyInput" class="calc-input" value="1200" min="1" step="any">
+              <span class="input-suffix" id="inputSuffix">метр</span>
+            </div>
+          </div>
+
+          <div>
+            <div class="form-group-title">
+              <span>1 тонны жишиг үнэ (₮)</span>
+              <span id="priceDisplay" style="color: #F8FAFC; font-weight: 700;">2,250,000 ₮</span>
+            </div>
+            <div class="price-slider-wrap">
+              <input type="range" id="priceSlider" class="price-slider" min="2000000" max="2700000" step="25000" value="2250000">
+              <div class="price-slider-meta">
+                <span>2,000,000 ₮</span>
+                <span>Зах зээлийн дундаж</span>
+                <span>2,700,000 ₮</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Result Column -->
+        <div class="calc-results-col">
+          <div>
+            <div class="result-header">
+              <h3 style="font-family: var(--font-heading); font-size: 1.25rem; font-weight: 800; color: #FFF;">
+                Тооцооллын үр дүн
+              </h3>
+              <span class="result-badge">Стандарт жин</span>
+            </div>
+
+            <div class="result-metric-grid">
+              <div class="metric-box">
+                <div class="metric-label">1 метрийн онолын жин</div>
+                <div class="metric-value"><span id="resWeightPerMeter">1.580</span><span class="metric-unit">кг/м</span></div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-label">Нийт жин</div>
+                <div class="metric-value" id="resTotalWeight">1.90 тн</div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-label">Нийт урт</div>
+                <div class="metric-value"><span id="resTotalMeters">1,200</span><span class="metric-unit">м</span></div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-label">12м багц (ширхэг)</div>
+                <div class="metric-value"><span id="resTotalBars">100</span><span class="metric-unit">ш</span></div>
+              </div>
+            </div>
+
+            <div class="result-total-box">
+              <div class="total-label">Багцаалсан нийт дүн</div>
+              <div class="total-amount"><span id="resTotalPrice">4,275,000</span> <span>₮</span></div>
+            </div>
+          </div>
+
+          <div class="calc-action-btns">
+            <a href="tel:85902277" class="btn-calc-order" id="btnTransferCalc">
+              <svg style="width: 20px; height: 20px;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+              </svg>
+              <span>Үнэ авах, шууд залгах: 8590-2277</span>
+            </a>
+            <p class="calc-footnote">
+              * Зах зээлийн ханш болон хэмжээний бодит үнийг утсаар баталгаажуулна уу.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Products Section -->
+  <section class="section" id="products">
+    <div class="container">
+      <div class="section-title-wrap">
+        <div class="badge-tag">Нэр төрөл</div>
+        <h2 class="section-title">Манай <span>Бүтээгдэхүүнүүд</span></h2>
+        <p class="section-desc">
+          Барилгын суурь, багана, хучилт болон даацын бүтээцэд зориулагдсан Бугатын болон стандартын арматур, катангиуд
+        </p>
+      </div>
+
+      <div class="products-filter-row">
+        <button class="filter-btn active" data-filter="all">Бүгд</button>
+        <button class="filter-btn" data-filter="armatur">Арматур (Ф10–Ф32)</button>
+        <button class="filter-btn" data-filter="katangi">Катанги (Ф6–Ф10)</button>
+        <button class="filter-btn" data-filter="erjger">Эржгэр катанги</button>
+      </div>
+
+      <div class="products-grid">
+        <!-- Product 1 -->
+        <div class="product-card" data-category="armatur">
+          <div class="product-card-header">
+            <img src="assets/images/armatur_post_1.jpg" alt="Бугатын Арматур Ф10-Ф32" class="product-card-img">
+            <span class="product-type-badge badge-armatur">Арматур</span>
+          </div>
+          <div class="product-card-body">
+            <h3 class="product-title">Бугатын Арматур (Ф10–Ф32)</h3>
+            <p class="product-subtitle">Өндөр даацын, уян хатан, чанарын гэрчилгээтэй</p>
+            <table class="product-specs-table">
+              <tr><td>Марк</td><td>HRB400E / HRB500E</td></tr>
+              <tr><td>Урт</td><td>12 метр стандарт</td></tr>
+              <tr><td>Диаметр</td><td>Ф10, Ф12, Ф14, Ф16, Ф20, Ф25, Ф32</td></tr>
+              <tr><td>Баталгаа</td><td>Шинжилгээний бичигтэй</td></tr>
+            </table>
+            <div class="product-card-footer">
+              <div class="product-price-est">
+                <span class="product-price-label">Борлуулалт</span>
+                <span class="product-price-val">Бэлэн байна</span>
+              </div>
+              <a href="tel:85902277" class="product-order-btn">Залгах</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card" data-category="katangi">
+          <div class="product-card-header">
+            <img src="assets/images/armatur_post_2.jpg" alt="Гөлгөр Катанги Ф6-Ф10" class="product-card-img">
+            <span class="product-type-badge badge-katangi">Катанги</span>
+          </div>
+          <div class="product-card-body">
+            <h3 class="product-title">Гөлгөр Катанги (Ф6–Ф10)</h3>
+            <p class="product-subtitle">Цагираг, даруулга, бетон хийцийн холбогч төмөр</p>
+            <table class="product-specs-table">
+              <tr><td>Хэмжээ</td><td>Ф6.0мм, Ф8.0мм, Ф10.0мм</td></tr>
+              <tr><td>Савалгаа</td><td>Ороомог боодолтой</td></tr>
+              <tr><td>Шинж чанар</td><td>Зөөлөн, таталт бөхийлт сайтай</td></tr>
+              <tr><td>Хэрэглээ</td><td>Суурийн холбоос, цагираг, хомут</td></tr>
+            </table>
+            <div class="product-card-footer">
+              <div class="product-price-est">
+                <span class="product-price-label">Борлуулалт</span>
+                <span class="product-price-val">Ороомог бэлэн</span>
+              </div>
+              <a href="tel:85902277" class="product-order-btn">Залгах</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card" data-category="erjger">
+          <div class="product-card-header">
+            <img src="assets/images/photo_4.jpg" alt="Эржгэр Катанги Ф8-Ф10" class="product-card-img">
+            <span class="product-type-badge badge-erjger">Эржгэр Катанги</span>
+          </div>
+          <div class="product-card-body">
+            <h3 class="product-title">Эржгэр Катанги (Ф8–Ф10)</h3>
+            <p class="product-subtitle">Бетон зуурмагтай холболтыг дээд зэргээр нэмэгдүүлнэ</p>
+            <table class="product-specs-table">
+              <tr><td>Хэмжээ</td><td>Ф8.0мм, Ф10.0мм</td></tr>
+              <tr><td>Гадаргуу</td><td>Хээтэй, эржгэр гадаргуутай</td></tr>
+              <tr><td>Давуу тал</td><td>Бэхжилт, барьцалдалт маш өндөр</td></tr>
+              <tr><td>Хэрэглээ</td><td>Тор, бэхэлгээ, хийцийн карказ</td></tr>
+            </table>
+            <div class="product-card-footer">
+              <div class="product-price-est">
+                <span class="product-price-label">Борлуулалт</span>
+                <span class="product-price-val">Бэлэн нөөцтэй</span>
+              </div>
+              <a href="tel:85902277" class="product-order-btn">Залгах</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Advantages Section -->
+  <section class="section" id="advantages" style="background: rgba(15, 20, 32, 0.4);">
+    <div class="container">
+      <div class="section-title-wrap">
+        <div class="badge-tag">Яагаад Жонон Төмөр гэж?</div>
+        <h2 class="section-title">Бидний <span>Үндсэн Давуу Талууд</span></h2>
+        <p class="section-desc">
+          Барилгын салбарт найдвартай байдал, үнэнч түншлэл, түргэн шуурхай үйлчилгээг эрхэмлэнэ.
+        </p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon-box">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+            </svg>
+          </div>
+          <h3 class="feature-title">100% Шинжилгээний Бичигтэй</h3>
+          <p class="feature-desc">Нийлүүлж буй бүх арматур, катанги нь магадлан итгэмжлэгдсэн лабораторийн шинжилгээний баталгаат бичигтэй ирдэг.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-box">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path>
+            </svg>
+          </div>
+          <h3 class="feature-title">Байнгын Бэлэн Нөөц</h3>
+          <p class="feature-desc">Улаанбаатар хот дахь терминал агуулахад бүх төрлийн хэмжээгээр тогтмол их хэмжээний нөөц хадгалагддаг.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-box">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+            </svg>
+          </div>
+          <h3 class="feature-title">Шуурхай Краны Ачилт</h3>
+          <p class="feature-desc">Хүнд даацын тусгай кран, төмөр замын талбайгаас таны тээврийн хэрэгсэлд дараалалгүй хурдан ачиж өгнө.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-box">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z"></path>
+            </svg>
+          </div>
+          <h3 class="feature-title">Үйлдвэрийн Шууд Үнэ</h3>
+          <p class="feature-desc">Ченжийн гар дамжаагүй, үйлдвэрлэгчээс шууд татан авсан тул зах зээлийн хамгийн уян хатан, өрсөлдөхүйц үнийг санал болгодог.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-box">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"></path>
+            </svg>
+          </div>
+          <h3 class="feature-title">Уян Хатан Нөхцөл & Бартер</h3>
+          <p class="feature-desc">Байгууллага, хувь хүмүүстэй хамтран ажиллахдаа гэрээт нөхцөл болон автомашин, үл хөдлөх бартер тохиролцох боломжтой.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-box">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+            </svg>
+          </div>
+          <h3 class="feature-title">Мэргэжлийн Зөвлөгөө</h3>
+          <p class="feature-desc">Барилгын төслийн зураг төсвийн дагуу шаардлагатай хэмжээ, тооцооллыг үнэ төлбөргүй гаргаж өгнө.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Contact Section -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="section-title-wrap">
+        <div class="badge-tag">Холбоо барих</div>
+        <h2 class="section-title">Бидэнтэй <span>Холбогдох</span></h2>
+        <p class="section-desc">
+          Борлуулалтын албаны утас болон албан ёсны хаягаар холбогдож үнийн санал, захиалгаа шуурхай баталгаажуулна уу.
+        </p>
+      </div>
+
+      <div class="contact-cards-grid">
+        <!-- Card 1: Phones -->
+        <div class="contact-card-box">
+          <div class="info-item">
+            <div class="info-icon">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+              </svg>
+            </div>
+            <div class="info-content" style="width: 100%;">
+              <h4>Борлуулалтын Алба</h4>
+              <p style="margin-bottom: 0.75rem;">Үнийн санал, захиалга өгөх боломжтой:</p>
+              <div class="phone-list-links">
+                <div class="phone-item-row">
+                  <a href="tel:85902277" class="phone-link-bold">8590-2277</a>
+                  <span class="phone-badge-tag">Үндсэн утас</span>
+                </div>
+                <div class="phone-item-row">
+                  <a href="tel:86863940" class="phone-link-bold">8686-3940</a>
+                </div>
+                <div class="phone-item-row">
+                  <a href="tel:88859858" class="phone-link-bold">8885-9858</a>
+                </div>
+                <div class="phone-item-row">
+                  <a href="tel:85118094" class="phone-link-bold">8511-8094</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2: Location & Working Hours -->
+        <div class="contact-card-box">
+          <div class="info-item">
+            <div class="info-icon">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+              </svg>
+            </div>
+            <div class="info-content">
+              <h4>Байршил & Терминал</h4>
+              <p>Улаанбаатар хот, Төмөр замын ачиж буулгах терминал талбай, Барилгын материалын бөөний төв.</p>
+            </div>
+          </div>
+
+          <div class="info-item" style="margin-top: 1.5rem;">
+            <div class="info-icon">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+              </svg>
+            </div>
+            <div class="info-content">
+              <h4>Ажиллах Цагийн Хуваарь</h4>
+              <p>Даваа – Бямба: 08:30 – 19:30<br>Ням: 09:00 – 18:00</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3: Facebook Direct Card -->
+        <div class="contact-card-box fb-card-direct" style="justify-content: space-between;">
+          <div class="fb-card-left" style="flex-direction: column; align-items: flex-start; gap: 1rem;">
+            <div style="display: flex; align-items: center; gap: 1rem;">
+              <div class="fb-icon-lg">
+                <svg fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                </svg>
+              </div>
+              <div>
+                <h4 style="color: #FFF; font-weight: 800; font-size: 1.2rem; margin-bottom: 0.2rem;">Жонон төмөр ХХК</h4>
+                <p style="color: #93C5FD; font-size: 0.88rem;">Албан ёсны Facebook хуудас</p>
+              </div>
+            </div>
+            <p style="color: var(--text-muted); font-size: 0.92rem; line-height: 1.6; margin-top: 0.5rem;">
+              Шинэ бүтээгдэхүүний мэдээлэл, нийлүүлэлтийн бодит бичлэг, хэрэглэгчийн сэтгэгдлийг Facebook хуудсаас шууд үзээрэй.
+            </p>
+          </div>
+          <div style="margin-top: 1.5rem; width: 100%;">
+            <a href="https://www.facebook.com/profile.php?id=61591006571906" target="_blank" rel="noopener" class="fb-btn-link" style="width: 100%; justify-content: center; padding: 0.85rem 1.5rem; font-size: 1rem;">
+              Facebook хуудсаар зочлох
+              <svg style="width: 18px; height: 18px;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- FAQ Section -->
+  <section class="section" style="background: rgba(10, 13, 20, 0.7); border-top: 1px solid var(--border-subtle);">
+    <div class="container">
+      <div class="section-title-wrap">
+        <div class="badge-tag">Асуулт, хариулт</div>
+        <h2 class="section-title">Түгээмэл <span>Асуултууд</span></h2>
+      </div>
+
+      <div class="faq-wrap">
+        <div class="faq-item active">
+          <button class="faq-question">
+            <span>Арматурын чанарын баталгаа, шинжилгээний бичиг дагалдах уу?</span>
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </button>
+          <div class="faq-answer">
+            Тийм. Нийлүүлж буй бүх арматур, катанги нь MNS 0279:2018 болон GB 1499.2 стандартын шаардлага бүрэн хангасан магадлан итгэмжлэгдсэн лабораторийн шинжилгээний албан ёсны бичигтэй дагалдана.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Хүргэлт болон ачилтын нөхцөл ямар байдаг вэ?</span>
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </button>
+          <div class="faq-answer">
+            Манай терминал талбайд өндөр хүчин чадлын гүүрэн болон авто кран тогтмол ажилладаг тул таны тээврийн хэрэгсэлд дараалалгүй түргэн шуурхай ачиж өгнө. Мөн хэрэгцээтэй бол Улаанбаатар хот дотор болон хөдөө орон нутагт тээврийн зохицуулалт хийж хүргэлтээр үйлчилнэ.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Бартер болон төлбөрийн уян хатан нөхцөл бий юу?</span>
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+          </button>
+          <div class="faq-answer">
+            Тийм ээ. Барилгын компаниуд болон их хэмжээний захиалагч нартай гэрээгээр хамтран ажиллах, автомашин (Toyota загвар) болон бусад барилгын талбайн төлбөрийн нөхцөлийг харилцан тохиролцох боломжтой.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="brand-link">
+            <img src="assets/jonon-logo-transparent.png" alt="" class="brand-logo" width="597" height="451">
+            <span class="brand-name">ЖОНОН<br>ТӨМӨР ХХК</span>
+          </a>
+          <p>
+            Бугатын болон дотоодын шилдэг үйлдвэрүүдийн өндөр чанартай арматур, катангийн найдвартай нийлүүлэгч.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Холбоосууд</h4>
+          <ul class="footer-links">
+            <li><a href="#about">Бидний тухай</a></li>
+            <li><a href="#products">Бүтээгдэхүүн</a></li>
+            <li><a href="#calculator">Жин тооцоолуур</a></li>
+            <li><a href="#advantages">Давуу тал</a></li>
+            <li><a href="#contact">Холбоо барих</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Бүтээгдэхүүн</h4>
+          <ul class="footer-links">
+            <li><a href="#products">Ф10–Ф32 Арматур</a></li>
+            <li><a href="#products">Ф6–Ф10 Катанги</a></li>
+            <li><a href="#products">Ф8–Ф10 Эржгэр катанги</a></li>
+            <li><a href="#products">Шинжилгээний бичигтэй</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Холбоо барих</h4>
+          <p style="color: #94A3B8; font-size: 0.9rem; margin-bottom: 0.6rem;">
+            Борлуулалтын алба: <strong style="color: #FFF;">8590-2277</strong>
+          </p>
+          <p style="color: #94A3B8; font-size: 0.9rem; margin-bottom: 0.6rem;">
+            Утас: 8686-3940, 8885-9858, 8511-8094
+          </p>
+          <p style="color: #94A3B8; font-size: 0.9rem;">
+            Facebook: <a href="https://www.facebook.com/profile.php?id=61591006571906" target="_blank" rel="noopener" style="color: #60A5FA;">Жонон төмөр ХХК</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 Жонон Төмөр ХХК. Бүх эрх хуулиар хамгаалагдсан.
+        </div>
+        <div>
+          Барилгын чанар, бат бөх суурийг хамтдаа тавья!
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal: Sample Quality Certificate -->
+  <div class="modal-backdrop" id="certModal">
+    <div class="modal-card modal-cert-card">
+      <div class="modal-header">
+        <div class="modal-header-tag">
+          MNS 0279:2018 / GB 1499.2
+        </div>
+        <button type="button" class="modal-close-btn" id="btnCloseCertModal">&times;</button>
+      </div>
+
+      <div class="cert-body">
+        <div class="cert-title-block">
+          <div class="cert-org">БАРИЛГЫН МАТЕРИАЛЫН СОРИЛТЫН ИТГЭМЖЛЭГДСЭН ЛАБОРАТОРИ</div>
+          <h3>ЧАНАРЫН ШИНЖИЛГЭЭНИЙ СОРИЛТЫН ДҮН (ГЭРЧИЛГЭЭ)</h3>
+          <p class="cert-sub">Марк: Халуунаар цувисан хавиргат ган туйван (HRB400E) | Бугат / Дотоодын үйлдвэр</p>
+        </div>
+
+        <div class="cert-table-wrap">
+          <table class="cert-table">
+            <thead>
+              <tr>
+                <th>Үзүүлэлтийн нэр</th>
+                <th>Стандартын шаардлага</th>
+                <th>Сорилтын дүн</th>
+                <th>Үнэлгээ</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Урсалтын хязгаар (ReH)</strong></td>
+                <td>≥ 400 МПа</td>
+                <td><span class="cert-pass">455 МПа</span></td>
+                <td><span class="cert-badge-ok">Тэнцсэн</span></td>
+              </tr>
+              <tr>
+                <td><strong>Бат бэхийн хязгаар (Rm)</strong></td>
+                <td>≥ 540 МПа</td>
+                <td><span class="cert-pass">620 МПа</span></td>
+                <td><span class="cert-badge-ok">Тэнцсэн</span></td>
+              </tr>
+              <tr>
+                <td><strong>Бат бэх ба урсалтын харьцаа (Rm/ReH)</strong></td>
+                <td>≥ 1.25</td>
+                <td><span class="cert-pass">1.36</span></td>
+                <td><span class="cert-badge-ok">Тэнцсэн</span></td>
+              </tr>
+              <tr>
+                <td><strong>Харьцангуй уртсалт (A)</strong></td>
+                <td>≥ 16.0 %</td>
+                <td><span class="cert-pass">19.5 %</span></td>
+                <td><span class="cert-badge-ok">Тэнцсэн</span></td>
+              </tr>
+              <tr>
+                <td><strong>180° Хүйтэн нугаралт</strong></td>
+                <td>Хагарал, цууралтгүй</td>
+                <td><span class="cert-pass">Цууралтгүй</span></td>
+                <td><span class="cert-badge-ok">Тэнцсэн</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="cert-footer-row">
+          <div class="cert-notes">
+            <p><strong>Дүгнэлт:</strong> Тус бүтээгдэхүүн нь барилгын даацын MNS 0279:2018 стандартын шаардлагыг бүрэн хангаж байна.</p>
+            <p style="margin-top: 0.35rem; font-size: 0.85rem; color: var(--text-dim);">Ачаа ачилтын хамт албан ёсны шинжилгээний хуудас олгогдоно.</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="modal-actions">
+        <a href="tel:85902277" class="btn btn-primary">
+          Захиалга өгөх: 8590-2277
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Call & Facebook Actions -->
+  <div class="floating-bar">
+    <button class="floating-btn scroll-top-btn" id="scrollTopBtn" title="Дээш очих">
+      <svg style="width: 22px; height: 22px;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
+      </svg>
+    </button>
+    <a href="https://www.facebook.com/profile.php?id=61591006571906" target="_blank" rel="noopener" class="floating-btn floating-fb" title="Facebook хуудас">
+      <svg style="width: 24px; height: 24px;" fill="currentColor" viewBox="0 0 24 24">
+        <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+      </svg>
+    </a>
+    <a href="tel:85902277" class="floating-btn floating-call" title="Шууд залгах (8590-2277)">
+      <svg style="width: 24px; height: 24px;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+      </svg>
+    </a>
+  </div>
+
+  <!-- Scripts -->
+  <script src="app.js"></script>
+</body>
+</html>

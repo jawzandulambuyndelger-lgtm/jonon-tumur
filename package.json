@@ -1,0 +1,12 @@
+{
+  "name": "jonon-tumur",
+  "version": "1.0.0",
+  "description": "Жонон Төмөр ХХК - Албан ёсны вебсайт",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "keywords": ["арматур", "катанги", "жонон төмөр", "барилгын материал"],
+  "author": "Jawzaa",
+  "license": "ISC"
+}

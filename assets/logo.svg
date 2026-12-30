@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 70" fill="none">
+  <defs>
+    <linearGradient id="logoRedGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF4D5E"/>
+      <stop offset="100%" stop-color="#DC2626"/>
+    </linearGradient>
+    <linearGradient id="logoSteelGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Emblem / Hexagonal Rebar Icon -->
+  <g transform="translate(4, 5)">
+    <polygon points="30,2 58,18 58,50 30,66 2,50 2,18" fill="#111827" stroke="url(#logoRedGrad)" stroke-width="2.5"/>
+    <line x1="16" y1="20" x2="44" y2="48" stroke="#374151" stroke-width="3" stroke-linecap="round"/>
+    <line x1="20" y1="14" x2="48" y2="42" stroke="#374151" stroke-width="3" stroke-linecap="round"/>
+    <line x1="12" y1="26" x2="40" y2="54" stroke="#374151" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 28 12 C 38 12 46 20 44 32 C 42 43 32 48 24 53 C 21 55 18 53 19 50 C 23 42 34 39 33 30 C 32 23 26 20 22 24 C 18 28 17 38 17 40 C 17 44 13 44 13 39 C 13 30 18 12 28 12 Z" fill="url(#logoRedGrad)" filter="url(#glow)"/>
+    <circle cx="30" cy="34" r="3.5" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Typography -->
+  <text x="74" y="34" font-family="'Outfit', 'Plus Jakarta Sans', sans-serif" font-weight="900" font-size="28" fill="url(#logoSteelGrad)" letter-spacing="1">JO</text>
+  
+  <!-- Stylized Flame O in JONON -->
+  <g transform="translate(118, 11)">
+    <circle cx="12" cy="17" r="11" fill="none" stroke="url(#logoRedGrad)" stroke-width="3.5"/>
+    <path d="M 12 7 C 16 11 18 16 16 21 C 14 26 9 27 7 24 C 5 21 7 17 10 15 C 12 13 12 10 12 7 Z" fill="url(#logoRedGrad)"/>
+    <circle cx="12" cy="17" r="2.5" fill="#FFF"/>
+  </g>
+  
+  <text x="148" y="34" font-family="'Outfit', 'Plus Jakarta Sans', sans-serif" font-weight="900" font-size="28" fill="url(#logoSteelGrad)" letter-spacing="1">NON</text>
+  
+  <!-- Sub-brand Mongolian Cyrillic text -->
+  <text x="75" y="55" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="13" fill="#EF4444" letter-spacing="1.5">ЖОНОН ТӨМӨР ХХК</text>
+</svg>
